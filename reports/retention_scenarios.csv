@@ -1,0 +1,13 @@
+budget,cost_per_customer,assumed_save_rate,horizon_months,value_basis,customers_selected,expected_retained,campaign_expenditure,estimated_value_protected,expected_net_benefit,roi_pct,break_even_save_rate
+10000.0,50.0,0.1,12,Revenue Proxy (Gross MRR),200,16.0,10000.0,18342.4,8342.4,83.42,0.0545
+10000.0,50.0,0.2,12,Revenue Proxy (Gross MRR),200,32.01,10000.0,36684.8,26684.8,266.85,0.0545
+10000.0,50.0,0.3,12,Revenue Proxy (Gross MRR),200,48.01,10000.0,55027.2,45027.2,450.27,0.0545
+25000.0,50.0,0.1,12,Revenue Proxy (Gross MRR),500,37.34,25000.0,41169.53,16169.53,64.68,0.0607
+25000.0,50.0,0.2,12,Revenue Proxy (Gross MRR),500,74.68,25000.0,82339.06,57339.06,229.36,0.0607
+25000.0,50.0,0.3,12,Revenue Proxy (Gross MRR),500,112.02,25000.0,123508.59,98508.59,394.03,0.0607
+50000.0,50.0,0.1,12,Revenue Proxy (Gross MRR),1000,69.37,50000.0,73533.42,23533.42,47.07,0.068
+50000.0,50.0,0.2,12,Revenue Proxy (Gross MRR),1000,138.73,50000.0,147066.84,97066.84,194.13,0.068
+50000.0,50.0,0.3,12,Revenue Proxy (Gross MRR),1000,208.1,50000.0,220600.27,170600.27,341.2,0.068
+100000.0,50.0,0.1,12,Revenue Proxy (Gross MRR),1346,88.04,67300.0,92430.34,25130.34,37.34,0.0728
+100000.0,50.0,0.2,12,Revenue Proxy (Gross MRR),2000,231.77,100000.0,239905.86,139905.86,139.91,0.0834
+100000.0,50.0,0.3,12,Revenue Proxy (Gross MRR),2000,347.65,100000.0,359858.79,259858.79,259.86,0.0834
